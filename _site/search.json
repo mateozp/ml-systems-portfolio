@@ -1,0 +1,128 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Machine Learning Systems — Portfolio",
+    "section": "",
+    "text": "Hello world from Quarto.\n\n\nShow code\n1 + 1\n\n\n2"
+  },
+  {
+    "objectID": "chapters/ch01/index.html",
+    "href": "chapters/ch01/index.html",
+    "title": "Ch01 — Linear Regression (Skeleton)",
+    "section": "",
+    "text": "This is Chapter 1."
+  },
+  {
+    "objectID": "notes/n01/index.html",
+    "href": "notes/n01/index.html",
+    "title": "Setting up bootstrap enviornment",
+    "section": "",
+    "text": "Steps (commands) to run within Git Bash."
+  },
+  {
+    "objectID": "notes/n02/index.html",
+    "href": "notes/n02/index.html",
+    "title": "Create Quarto project files",
+    "section": "",
+    "text": "mkdir -p notes chapters/ch01\nCreate new folders in the project file. -p creates the parent chapters as well as ch01. Note that this command doesn’t fail if the folders already exist."
+  },
+  {
+    "objectID": "notes/n02/index.html#quarto",
+    "href": "notes/n02/index.html#quarto",
+    "title": "Create Quarto project files",
+    "section": "```Quarto",
+    "text": "```Quarto"
+  },
+  {
+    "objectID": "notes/n02/index.html#title-example-title",
+    "href": "notes/n02/index.html#title-example-title",
+    "title": "Create Quarto project files",
+    "section": "title: “Example Title”",
+    "text": "title: “Example Title”\nThis as an example! - Markdown works - You can also execute python"
+  },
+  {
+    "objectID": "notes/n01/index.html#create-project-folder",
+    "href": "notes/n01/index.html#create-project-folder",
+    "title": "Setting up bootstrap enviornment",
+    "section": "1 Create project folder",
+    "text": "1 Create project folder\nmkdir -p /c/Users/&lt;YourUsername&gt;/Desktop/ml-systems-portfolio\nCreate directory (folder) for the project."
+  },
+  {
+    "objectID": "notes/n01/index.html#change-into-project-folder",
+    "href": "notes/n01/index.html#change-into-project-folder",
+    "title": "Setting up bootstrap enviornment",
+    "section": "2 Change into project folder",
+    "text": "2 Change into project folder\ncd /c/Users/&lt;YourUsername&gt;/Desktop/ml-systems-portfolio\nMove your shell’s working directory to the project root so all subsequent commands happen inside this project."
+  },
+  {
+    "objectID": "notes/n01/index.html#create-python-virtual-environment",
+    "href": "notes/n01/index.html#create-python-virtual-environment",
+    "title": "Setting up bootstrap enviornment",
+    "section": "3 Create python virtual environment",
+    "text": "3 Create python virtual environment\npython -m venv .venv\nIsolates python packages for this projects so versions don’t clash with other projects, .venv is the common\nfolder name. -m refers to run module as a script, in this case the module is venv, and .venv is the argument\nwe are passing (the folder name)."
+  },
+  {
+    "objectID": "notes/n01/index.html#activate-virtual-enviornment",
+    "href": "notes/n01/index.html#activate-virtual-enviornment",
+    "title": "Setting up bootstrap enviornment",
+    "section": "4 Activate virtual enviornment",
+    "text": "4 Activate virtual enviornment\nsource .venv/Scripts/activate\nAdjusts shell’s PATH so python and pip refer to the ones inside .venv."
+  },
+  {
+    "objectID": "notes/n01/index.html#upgrade-pip",
+    "href": "notes/n01/index.html#upgrade-pip",
+    "title": "Setting up bootstrap enviornment",
+    "section": "5 Upgrade pip",
+    "text": "5 Upgrade pip\npip install --upgrade pip\nAvoid dependency resolver quirks and to get security/bug fixes."
+  },
+  {
+    "objectID": "notes/n01/index.html#install-jupyter-kernel-support",
+    "href": "notes/n01/index.html#install-jupyter-kernel-support",
+    "title": "Setting up bootstrap enviornment",
+    "section": "6 Install jupyter + kernel support",
+    "text": "6 Install jupyter + kernel support\npip install jupyter ipykernel\nJupyter gives notebook tooling (used under the hood by Quarto), ipykernel regesters a python kernel so\nnotebooks can execute code within this .venv."
+  },
+  {
+    "objectID": "notes/n01/index.html#template-copy-paste",
+    "href": "notes/n01/index.html#template-copy-paste",
+    "title": "Setting up bootstrap enviornment",
+    "section": "7 Template (copy-paste)",
+    "text": "7 Template (copy-paste)\nmkdir NEW_PROJECT && cd NEW_PROJECT\npython -m venv .venv\nsource .venv/Scripts/activate\npip install --upgrade pip\npip install jupyter ipykernel"
+  },
+  {
+    "objectID": "notes/n02/index.html#create-homepage-index.qmd",
+    "href": "notes/n02/index.html#create-homepage-index.qmd",
+    "title": "Create Quarto project files",
+    "section": "3 Create Homepage (index.qmd)",
+    "text": "3 Create Homepage (index.qmd)\n---\ntitle: \"Example Title\"\n---\n\nThis as an example!\n- Markdown works\n- You can also\nThis will be the homepage for the site, all future pages we create will have their own index.qmd file that will be in the same format."
+  },
+  {
+    "objectID": "notes/n02/index.html#render-quarto-site",
+    "href": "notes/n02/index.html#render-quarto-site",
+    "title": "Create Quarto project files",
+    "section": "4 Render Quarto site",
+    "text": "4 Render Quarto site\nquarto preview\nRunning this command in Git Bash will run the site in localhost allowing you to test the functionality. To end the preview use ctrl + c."
+  },
+  {
+    "objectID": "notes/n00/index.html",
+    "href": "notes/n00/index.html",
+    "title": "Necessary Downloads (Prerequisites)",
+    "section": "",
+    "text": "There are a number of software packages that must be downloaded to carry out this project:\n\nPython\nQuarto\nVisual Studio Code\nGit Bash"
+  },
+  {
+    "objectID": "notes/n02/index.html#make-folders",
+    "href": "notes/n02/index.html#make-folders",
+    "title": "Create Quarto project files",
+    "section": "",
+    "text": "mkdir -p notes chapters/ch01\nCreate new folders in the project file. -p creates the parent chapters as well as ch01. Note that this command doesn’t fail if the folders already exist."
+  },
+  {
+    "objectID": "notes/n02/index.html#project-configuration-_quarto.yml",
+    "href": "notes/n02/index.html#project-configuration-_quarto.yml",
+    "title": "Create Quarto project files",
+    "section": "2 Project configuration (_quarto.yml)",
+    "text": "2 Project configuration (_quarto.yml)\nproject:\n  type: website\n  output-dir: _site\n\nwebsite:\n  title: \"ML Systems Portfolio\"\n  navbar:\n    left:\n      - href: index.qmd\n        text: Home\n      - href: notes/concepts.qmd\n        text: Notes\n      - text: Chapters\n        menu:\n          - text: \"Ch01 — Linear Regression\"\n            href: chapters/ch01/index.qmd\n\nformat:\n  html:\n    embed-resources: true\n    code-fold: true\n    code-summary: \"Show code\"\n    code-tools: true\n    df-print: paged\n    theme: brite\n\ntoc: true\nnumber-sections: true\n#bibliography: references.bib\n#nocite: '@*'\n\nexecute:\n  #cache: true\n  freeze: auto\n  warning: false\n  error: true\nThis creates the necessary html files for the site to work and is also where you must manually indicate the links to the different pages within the site. Let’s go throgh what each setting means so you can customize your cite as you wish:\n\nProject section\n\ntype: in this case indicates a multi-page website (alt: website, book, article, manuscript)\n\noutput-dir: where the site gets rendered\n\nWebsite section\n\ntitle: appears in browser navigation and header\n\nnavbar: orientation of items shown (alt: left, right)\n\nhref: link to file\n\ntext: label shown for that link\n\nmenu: dropdown with multiple options\n\nFormat section\n\nembed-resources: bundle all files into one html (true) or create extra folders (false)\n\ncode-fold: allow code to be expanded/collapsed (true) or always show (false)\n\ncode-summary: label for code folding\n\ncode-tools: add menu to copy/download code\n\ndf-print: how dataframes are displayed (default, paged, kable)\n\ntheme: visual style from Bootswatch themes\n\nOther\n\ntoc: creates table of contents\n\nnumber-sections: numbers sections\n\nbibliography: points to the file with citations\n\nnocite: @* indicates that all references be displayed even if not cited in text\n\nExecute\n\ncache: saves code chunk outputs\nfreeze: auto menas don’t rerun code unless the source changes\nwarning: hide warning outputs from the code\nerror: show errors in the code"
+  }
+]

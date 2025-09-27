@@ -1,0 +1,12 @@
+{
+  "hash": "e70d27ef9b1cc68eba95641958e725b5",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"Setting up bootstrap enviornment\"\n---\n\nSteps (commands) to run within git bash.\n\n### Create project folder\n```{bash}\nmkdir -p /c/Users/<YourUsername>/Desktop/ml-systems-portfolio\n```\n\nCreate directory (folder) for the project.\n\n### Change into project folder\n\n```         \ncd /c/Users/<YourUsername>/Desktop/ml-systems-portfolio\n```\n\nMove your shell’s working directory to the project root so all subsequent commands happen inside this project.\n\n### Create python virtual environment\n\n```         \npython -m venv .venv\n```\n\nIsolates `python` packages for this projects so versions don't clash with other projects, `.venv` is the common folder name. `-m` refers to run module as a script, in this case the module is venv, and .venv is the argument we are passing (the folder name).\n\n### Activate virtual enviornment\n\n```         \nsource .venv/Scripts/activate\n```\n\nAdjusts shell's `PATH` so `python` and `pip` refer to the ones inside `.venv`.\n\n### Upgrade pip\n\n```\npip install --upgrade pip\n```\nAvoid dependency resolver quirks and to get security/bug fixes.\n\n### Install jupyter + kernel support\n\n```\npip install jupyter ipykernel\n```\n\nJupyter gives notebook tooling (used under the hood by Quarto), ipykernel regesters a python kernel so notebooks can execute code within this `.venv`.\n\n### Template (copy-paste)\n\n```         \nmkdir NEW_PROJECT && cd NEW_PROJECT\npython -m venv .venv\nsource .venv/Scripts/activate\npip install --upgrade pip\npip install jupyter ipykernel\n```\n\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

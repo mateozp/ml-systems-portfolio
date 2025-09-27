@@ -1,0 +1,12 @@
+{
+  "hash": "d3b87cd7468a7b74229015fe8e2a72ee",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"Create Quarto project files\"\n---\n\n### Make folders\n\n```bash\nmkdir -p notes chapters/ch01\n```\nCreate new folders in the project file. -p creates the parent `chapters` as well as `ch01`. Note that this command doesn't fail if the folders already exist.\n\n### Project configuration (_quarto.yml)\n\n```yml\nproject:\n  type: website\n  output-dir: _site\n\nwebsite:\n  title: \"ML Systems Portfolio\"\n  navbar:\n    left:\n      - href: index.qmd\n        text: Home\n      - href: notes/concepts.qmd\n        text: Notes\n      - text: Chapters\n        menu:\n          - text: \"Ch01 — Linear Regression\"\n            href: chapters/ch01/index.qmd\n\nformat:\n  html:\n    toc: true\n\nexecute:\n  cache: true\n  freeze: auto\n\n```\n\nThis creates the necessary html files for the site to work and is also where you must manually indicate \\\\\nthe links to the different pages within the site.\n\n### Create Homepage (index.qmd)\n\n```Quarto\n---\ntitle: \"Example Title\"\n---\n\nThis as an example!\n- Markdown works\n\n:::warning\nThis is a warning example. Be careful with your actions!\n:::\n\n::: {#393d1e20 .cell execution_count=1}\n``` {.python .cell-code}\n1+1\n```\n\n::: {.cell-output .cell-output-display execution_count=1}\n```\n2\n```\n:::\n:::\n\n\n```\n\n",
+    "supporting": [
+      "index_files\\figure-html"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

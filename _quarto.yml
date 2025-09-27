@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "ML Systems Portfolio"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Notes
+        menu:
+          - text: "N00 — Prerequisite Downloads"
+            href: notes/n00/index.qmd
+          - text: "N01 — Setting up bootstrap environment"
+            href: notes/n01/index.qmd
+          - text: "N02 — Create Quarto project"
+            href: notes/n02/index.qmd
+
+      - text: Chapters
+        menu:
+          - text: "Ch01 — Linear Regression"
+            href: chapters/ch01/index.qmd
+
+format:
+  html:
+    embed-resources: true
+    code-fold: true
+    code-summary: "Show code"
+    code-tools: true
+    code-line-numbers: true
+    df-print: paged
+    theme: lux
+
+toc: true
+number-sections: true
+#bibliography: references.bib
+#nocite: '@*'
+
+execute:
+  #cache: true
+  freeze: auto
+  warning: false
+  error: true

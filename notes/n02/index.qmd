@@ -1,0 +1,113 @@
+---
+title: "Create Quarto project files"
+---
+
+## Make folders
+
+```bash
+mkdir -p notes chapters/ch01
+```
+Create new folders in the project file. -p creates the parent `chapters` as well as `ch01`. 
+Note that this command doesn't fail if the folders already exist.
+
+## Project configuration (_quarto.yml)
+
+```yml
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "ML Systems Portfolio"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: notes/concepts.qmd
+        text: Notes
+      - text: Chapters
+        menu:
+          - text: "Ch01 — Linear Regression"
+            href: chapters/ch01/index.qmd
+
+format:
+  html:
+    embed-resources: true
+    code-fold: true
+    code-summary: "Show code"
+    code-tools: true
+    df-print: paged
+    theme: brite
+
+toc: true
+number-sections: true
+#bibliography: references.bib
+#nocite: '@*'
+
+execute:
+  #cache: true
+  freeze: auto
+  warning: false
+  error: true
+
+```
+
+This creates the necessary html files for the site to work and is also where you must manually indicate the
+links to the different pages within the site. Let's go throgh what each setting means so you can customize
+your cite as you wish:
+
+- **Project section**  
+  - *type*: in this case indicates a multi-page website (alt: *website*, *book*, *article*, *manuscript*)  
+  - *output-dir*: where the site gets rendered  
+
+- **Website section**  
+  - *title*: appears in browser navigation and header  
+  - *navbar*: orientation of items shown (alt: *left*, *right*)  
+  - *href*: link to file  
+  - *text*: label shown for that link  
+  - *menu*: dropdown with multiple options  
+
+- **Format section**  
+  - *embed-resources*: bundle all files into one html (*true*) or create extra folders (*false*)  
+  - *code-fold*: allow code to be expanded/collapsed (*true*) or always show (*false*)  
+  - *code-summary*: label for code folding  
+  - *code-tools*: add menu to copy/download code  
+  - *df-print*: how dataframes are displayed (*default*, *paged*, *kable*)  
+  - *theme*: visual style from [Bootswatch themes](https://bootswatch.com/)  
+
+- **Other**  
+  - *toc*: creates table of contents  
+  - *number-sections*: numbers sections  
+  - *bibliography*: points to the file with citations  
+  - *nocite*: `@*` indicates that all references be displayed even if not cited in text 
+
+- **Execute**
+    - *cache*: saves code chunk outputs
+    - *freeze*: `auto` menas don't rerun code unless the source changes
+    - *warning*: hide warning outputs from the code
+    - *error*: show errors in the code
+
+
+## Create Homepage (index.qmd)
+
+```Quarto
+---
+title: "Example Title"
+---
+
+This as an example!
+- Markdown works
+- You can also
+```
+
+This will be the homepage for the site, all future pages we create will have their own index.qmd file that
+will be in the same format.
+
+## Render Quarto site
+
+```bash
+quarto preview
+```
+
+Running this command in `Git Bash` will run the site in `localhost` allowing you to test the functionality.
+To end the preview use `ctrl + c`.

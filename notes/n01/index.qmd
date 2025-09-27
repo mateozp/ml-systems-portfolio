@@ -1,0 +1,64 @@
+---
+title: "Setting up bootstrap enviornment"
+---
+
+Steps (commands) to run within Git Bash.
+
+## Create project folder
+```bash
+mkdir -p /c/Users/<YourUsername>/Desktop/ml-systems-portfolio
+```
+
+Create directory (folder) for the project.
+
+## Change into project folder
+
+```bash   
+cd /c/Users/<YourUsername>/Desktop/ml-systems-portfolio
+```
+
+Move your shell’s working directory to the project root so all subsequent commands happen inside this project.
+
+## Create python virtual environment
+
+```bash           
+python -m venv .venv
+```
+
+Isolates `python` packages for this projects so versions don't clash with other projects, `.venv` is the common \
+folder name. `-m` refers to run module as a script, in this case the module is venv, and .venv is the argument \
+we are passing (the folder name).
+
+## Activate virtual enviornment
+
+```bash           
+source .venv/Scripts/activate
+```
+
+Adjusts shell's `PATH` so `python` and `pip` refer to the ones inside `.venv`.
+
+## Upgrade pip
+
+```bash  
+pip install --upgrade pip
+```
+Avoid dependency resolver quirks and to get security/bug fixes.
+
+## Install jupyter + kernel support
+
+```bash  
+pip install jupyter ipykernel
+```
+
+Jupyter gives notebook tooling (used under the hood by Quarto), ipykernel regesters a python kernel so \
+notebooks can execute code within this `.venv`.
+
+## Template (copy-paste)
+
+```bash           
+mkdir NEW_PROJECT && cd NEW_PROJECT
+python -m venv .venv
+source .venv/Scripts/activate
+pip install --upgrade pip
+pip install jupyter ipykernel
+```

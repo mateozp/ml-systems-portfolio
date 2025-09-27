@@ -1,0 +1,12 @@
+{
+  "hash": "3f2d56a159fe79b8577f68a128ae7ff9",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"Machine Learning Systems — Portfolio\"\n---\n\nHello world from Quarto.\n\n::: {#e6184c67 .cell execution_count=1}\n``` {.python .cell-code}\n1 + 1\n```\n\n::: {.cell-output .cell-output-display execution_count=1}\n```\n2\n```\n:::\n:::\n\n\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}
